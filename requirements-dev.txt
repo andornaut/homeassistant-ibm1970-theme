@@ -2,5 +2,5 @@
 # red without a commit here. Dependabot proposes the bump through the pip
 # ecosystem, which it only reads from a manifest: pinned in the workflow
 # instead, this pin would never be offered one.
-PyYAML==6.0.3
+PyYAML==6.0.4
 ruff==0.17.6
